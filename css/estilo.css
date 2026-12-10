@@ -86,7 +86,7 @@ nav ul li a:hover {
     margin: 40px auto;
     padding: 50px 40px;
     background: linear-gradient(rgba(15, 80, 99, 0.35), rgba(15, 80, 99, 0.55)),
-        url("../img/nav_background.png") center/cover no-repeat;
+        url("../img/nav_background.jpg") center/cover no-repeat;
     background-color: #1f9bb0;
     border-radius: 15px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
