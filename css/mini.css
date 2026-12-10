@@ -1,0 +1,121 @@
+/* ==========================================================
+   mini.css · Móvil (hasta 480 px)
+   Una sola columna a casi todo el ancho, menú apilado,
+   tablas y tarjetas más compactas. Se carga después de
+   estilo.css.
+   ========================================================== */
+
+h1 {
+    display: block;
+    font-size: 1.55rem;
+    letter-spacing: 0.5px;
+    margin: 20px 4% 15px;
+    padding-bottom: 4px;
+}
+
+nav ul {
+    width: 92%;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 0;
+}
+
+nav ul li a {
+    text-align: center;
+    padding: 10px 14px;
+}
+
+#intro {
+    width: 92%;
+    margin: 20px auto;
+    padding: 30px 18px;
+}
+
+#intro h2 {
+    font-size: 1.6rem;
+}
+
+#intro p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.btn-intro {
+    padding: 12px 26px;
+    font-size: 14px;
+}
+
+main {
+    width: 92%;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 0;
+}
+
+#columna-izquierda,
+#columna-derecha,
+#comentarios {
+    grid-column: 1;
+    grid-row: auto;
+}
+
+.tarjeta,
+.tarjeta-jugar {
+    padding: 20px 16px;
+    margin-bottom: 20px;
+}
+
+#dato-curioso {
+    padding: 20px 16px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.material {
+    padding: 15px 16px;
+}
+
+table {
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px;
+}
+
+th {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.icono-datos {
+    width: 40px;
+    height: 24px;
+}
+
+/* Sin efecto de elevación al pasar el dedo (en móvil se queda "pegado"). */
+.tarjeta:hover,
+.tarjeta-jugar:hover,
+#dato-curioso:hover {
+    transform: none;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 30px 15px 20px;
+}
+
+/* La etiqueta es blanca en estilo.css y la tarjeta del formulario
+   también, así que el texto no se veía. */
+form label {
+    color: #1E293B;
+}

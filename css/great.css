@@ -1,0 +1,28 @@
+/* ==========================================================
+   great.css · Escritorio (pantallas de más de 980 px)
+   Se carga después de estilo.css, que ya está pensado para
+   esta anchura. Aquí solo se limita el ancho máximo para que
+   el blog no se estire en monitores muy grandes.
+   ========================================================== */
+
+nav ul,
+#intro,
+main {
+    max-width: 1240px;
+}
+
+/* Alinea el título con el borde izquierdo del contenido,
+   también cuando el contenido deja de crecer (más de 1650 px). */
+h1 {
+    margin-left: max(12.5%, calc((100% - 1240px) / 2));
+}
+
+main {
+    gap: 40px;
+}
+
+/* La etiqueta es blanca en estilo.css y la tarjeta del formulario
+   también, así que el texto no se veía. */
+form label {
+    color: #1E293B;
+}

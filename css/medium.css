@@ -1,0 +1,61 @@
+/* ==========================================================
+   medium.css · Tablet (de 481 px a 980 px)
+   Una sola columna, contenido más ancho y títulos algo
+   más pequeños. Se carga después de estilo.css.
+   ========================================================== */
+
+h1 {
+    font-size: 2.1rem;
+    margin: 25px 5% 15px;
+}
+
+nav ul {
+    width: 92%;
+    gap: 8px;
+}
+
+nav ul li a {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+#intro {
+    width: 90%;
+    margin: 30px auto;
+    padding: 40px 25px;
+}
+
+#intro h2 {
+    font-size: 1.9rem;
+}
+
+/* Rejilla de una columna: primero los artículos, después los
+   datos curiosos y el mapa, y al final el formulario. */
+main {
+    width: 90%;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 0;
+}
+
+#columna-izquierda,
+#columna-derecha,
+#comentarios {
+    grid-column: 1;
+    grid-row: auto;
+}
+
+.tarjeta,
+.tarjeta-jugar {
+    padding: 28px;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+/* La etiqueta es blanca en estilo.css y la tarjeta del formulario
+   también, así que el texto no se veía. */
+form label {
+    color: #1E293B;
+}
